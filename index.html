@@ -619,7 +619,7 @@ textarea.ans-input { min-height: 92px; resize: vertical; }
    ===================================================================== */
 window.GAME_ACCESS = {
   newPassword: "",
-  accessHash: "6da5d441"   // 預設對應密碼（已雜湊隱藏）
+  accessHash: "3c64c76e"   // 預設對應密碼（已雜湊隱藏）
 };
 
 window.hashAccessCode = function (str) {
@@ -5261,8 +5261,8 @@ GAME_DATA.quizShort = [
     app.appendChild(wrap);
   }
 
-  window.Screens = { showTitle: showTitle };
-  window.addEventListener('DOMContentLoaded', showTitle);
+  window.Screens = { showTitle: showTitle, showAccessGate: showAccessGate };
+  window.addEventListener('DOMContentLoaded', showAccessGate);
 })();
 
 </script>
